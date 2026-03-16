@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 14% 98%;
+    --foreground: 220 39% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 39% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 39% 11%;
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 13% 91%;
+    --secondary-foreground: 220 39% 11%;
+    --muted: 220 13% 91%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 24 95% 53%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[#F9FAFB] text-[#111827];
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #111827;
+  }
+  h1 {
+    line-height: 1.1;
+  }
+}
+
+/* Ensure bold text displays properly - MUST be outside @layer for proper specificity */
+strong,
+b {
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+[contenteditable] strong,
+[contenteditable] b,
+[contenteditable] * strong,
+[contenteditable] * b {
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+.text-output strong,
+.text-output b,
+.text-output * strong,
+.text-output * b {
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* Additional specific targeting for the AI text cleaner */
+div[contenteditable="true"] strong,
+div[contenteditable="true"] b {
+  font-weight: 700 !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* CRITICAL: Override font-mono class for bold text - monospace fonts often don't render bold properly */
+.font-mono strong,
+.font-mono b {
+  font-weight: 700 !important;
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+/* DEBUG: Visual indicator for bold tags - can see if tags are present */
+[contenteditable] strong,
+[contenteditable] b {
+  background-color: rgba(255, 255, 0, 0.1);
+  font-weight: 700 !important;
+}
+
+.text-output strong,
+.text-output b {
+  background-color: rgba(255, 255, 0, 0.1);
+  font-weight: 700 !important;
+}

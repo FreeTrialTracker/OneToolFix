@@ -1,0 +1,190 @@
+# OneToolFix
+
+> Free online tools for developers, content creators, and digital marketers
+
+## Overview
+
+OneToolFix is a collection of 74+ browser-based utilities that help developers, content creators, and digital marketers perform common tasks without installing software or creating accounts. All tools run entirely in your browser for instant results, complete privacy, and data security.
+
+## Categories
+
+- Text Tools: /categories/text-tools
+- SEO Tools: /categories/seo-tools
+- Data Tools: /categories/data-tools
+- Code Tools: /categories/code-tools
+- Web Tools: /categories/web-tools
+- AI Text Tools: /categories/ai-text-tools
+
+## Popular Tools
+
+### Text Tools
+- Remove Markdown Formatting: /tools/remove-markdown-formatting
+- Text Case Converter: /tools/text-case-converter
+- Word Counter: /tools/word-counter
+- Remove Extra Spaces: /tools/remove-extra-spaces
+- Smart Quote Converter: /tools/smart-quote-converter
+- Remove Line Breaks: /tools/remove-line-breaks
+
+### SEO Tools
+- Meta Tag Generator: /tools/meta-tag-generator
+- Title Tag Length Checker: /tools/title-tag-length-checker
+- Meta Description Length Checker: /tools/meta-description-length-checker
+- SERP Snippet Optimizer: /tools/serp-snippet-optimizer
+- Open Graph Tag Preview: /tools/open-graph-tag-preview
+- Schema Markup Generator: /tools/schema-markup-generator
+
+### Data Tools
+- JSON Formatter: /tools/json-formatter
+- JSON Validator: /tools/json-validator
+- JSON Minifier: /tools/json-minifier
+- JSON to CSV: /tools/json-to-csv
+- CSV to JSON: /tools/csv-to-json
+- XML Formatter: /tools/xml-formatter
+- XML to JSON: /tools/xml-to-json
+- YAML to JSON: /tools/yaml-to-json
+- JSON to YAML: /tools/json-to-yaml
+- Base64 Encoder/Decoder: /tools/base64-encoder-decoder
+- URL Query Parser: /tools/url-query-parser
+- Timestamp Converter: /tools/timestamp-converter
+
+### Code Tools
+- JavaScript Formatter: /tools/javascript-formatter
+- HTML Formatter: /tools/html-formatter
+- CSS Formatter: /tools/css-formatter
+- HTML Minifier: /tools/html-minifier
+- CSS Minifier: /tools/css-minifier
+- JS Minifier: /tools/js-minifier
+- Code Beautifier: /tools/code-beautifier
+- JWT Decoder: /tools/jwt-decoder
+- Regex Tester: /tools/regex-tester
+- Cron Expression Builder: /tools/cron-expression-builder
+- URL Encoder/Decoder: /tools/url-encoder-decoder
+- HTML Escape/Unescape: /tools/html-escape-unescape
+- Markdown to HTML: /tools/markdown-to-html
+- HTML to Markdown: /tools/html-to-markdown
+
+### Web Tools
+- Robots.txt Generator: /tools/robots-txt-generator
+- Sitemap XML Generator: /tools/sitemap-xml-generator
+- HTML Website Inspector: /tools/html-website-inspector
+- Canonical Tag Checker: /tools/canonical-tag-checker
+- Redirect Generator: /tools/redirect-generator
+- HTTP Header Checker: /tools/http-header-checker
+
+### AI Text Tools
+- AI Text Cleaner: /tools/ai-text-cleaner
+- Clean ChatGPT Text: /tools/clean-chatgpt-text
+- Remove AI Formatting: /tools/remove-ai-formatting
+- Fix Copy-Paste Formatting: /tools/fix-copy-paste-formatting
+- Normalize AI Paragraphs: /tools/normalize-ai-paragraphs
+
+## Key Features
+
+- **No Installation Required**: All tools run directly in your web browser
+- **Complete Privacy**: All processing happens locally on your device - data never leaves your browser
+- **No Account Needed**: Use any tool instantly without signing up or logging in
+- **100% Free**: No usage limits, paywalls, or hidden fees
+- **Mobile Friendly**: Fully responsive design works on all devices
+- **Open Source Philosophy**: Built with modern web technologies (Next.js, React, TypeScript, Tailwind CSS)
+
+## Use Cases
+
+### For Developers
+- Format and validate JSON, XML, YAML data
+- Minify HTML, CSS, JavaScript for production
+- Decode JWT tokens for debugging authentication
+- Test regular expressions with visual feedback
+- Build cron expressions for scheduled tasks
+- Encode/decode Base64 and URL strings
+- Convert between data formats (JSON ↔ CSV ↔ XML ↔ YAML)
+- Parse URL query parameters
+- Convert Unix timestamps
+
+### For Content Creators
+- Remove markdown formatting from AI-generated content
+- Convert text cases (uppercase, lowercase, title case, sentence case)
+- Count words and characters for essays, LinkedIn posts, Twitter/X
+- Fix spacing issues and normalize paragraphs
+- Remove line breaks and extra whitespace
+- Convert between straight and curly quotes
+- Generate styled Unicode text
+
+### For Digital Marketers & SEO Professionals
+- Generate and validate meta tags
+- Check title tag and meta description lengths
+- Preview SERP snippets before publishing
+- Create Open Graph tags for social sharing
+- Generate schema markup (JSON-LD) for rich snippets
+- Create robots.txt files for crawlers
+- Generate XML sitemaps
+- Check canonical tags and HTTP headers
+
+### For AI Users
+- Clean ChatGPT, Claude, Gemini output
+- Remove markdown artifacts from AI responses
+- Fix formatting issues in AI-generated content
+- Prepare AI content for email, documents, publishing
+- Normalize AI-generated paragraphs
+
+## Tool Philosophy
+
+OneToolFix tools are designed with these principles:
+
+1. **Privacy First**: All processing happens in your browser. No data is sent to servers.
+2. **Zero Friction**: No accounts, no installations, no barriers to using the tools.
+3. **Production Ready**: Tools generate standards-compliant output suitable for real-world use.
+4. **Developer Focused**: Built by developers for developers, but accessible to everyone.
+5. **Fast & Responsive**: Instant results with clean, modern interfaces.
+
+## Technical Stack
+
+- **Framework**: Next.js 13 with App Router
+- **Language**: TypeScript
+- **UI Components**: shadcn/ui with Radix UI primitives
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Hosting**: Static site generation for maximum performance
+
+## Navigation
+
+- Home: /
+- All Tools: /tools
+- All Categories: /categories
+- Blog: /blog
+- About: /about
+- Contact: /contact
+- Privacy Policy: /privacy-policy
+- Terms of Service: /terms-of-service
+- Disclaimer: /disclaimer
+
+## SEO & Discovery
+
+OneToolFix is optimized for search engines with:
+- Semantic HTML structure
+- Comprehensive meta tags and Open Graph data
+- Schema.org structured data (WebApplication, FAQPage, BreadcrumbList)
+- XML sitemaps
+- Robots.txt configuration
+- Canonical URLs
+- Fast loading times with static generation
+
+## Recently Added Developer Tools
+
+### JWT Decoder
+Decode JSON Web Tokens instantly in your browser. Inspect header, payload, claims, expiration time (exp), issued-at (iat), not-before (nbf), and signature structure. Essential for debugging authentication flows and API tokens. All decoding happens locally - tokens never leave your device.
+
+### Regex Tester
+Test and debug regular expressions with real-time visual highlighting. See all matches, capture groups, and match positions instantly. Supports global (g), case-insensitive (i), and multiline (m) flags. Perfect for validating email addresses, phone numbers, URLs, and developing text parsing patterns.
+
+### Cron Expression Builder
+Build cron expressions using a visual interface with dropdowns for minute, hour, day-of-month, and day-of-week. Generate standard 5-field cron syntax with human-readable explanations. Includes common presets for hourly, daily, weekly, and monthly schedules.
+
+## Contact & Support
+
+For questions, suggestions, or bug reports, visit /contact
+
+---
+
+Last updated: March 2026
+Version: 1.0
+Tools: 74+
